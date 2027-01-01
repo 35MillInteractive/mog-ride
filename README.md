@@ -1,8 +1,8 @@
 # Mog Ride
 
-Climb aboard a Moogle balloon and really ride it. Fly to islands in the sky with your squad, run from balloon to balloon in the air, and cast three new spells: Kupo Red, Kupo Green and Kupo Blue.
+Climb aboard a Moogle balloon and really ride it. Fly to islands in the sky with your squad, run from balloon to balloon in the air, and cast three new spells: Kupo Red, Kupo Green and Kupo Blue. New: in Valkurm Dunes the land now goes on beyond the edge of the zone.
 
-**This is a community playtest.** It was tested in our lab. The crossing and this version of the Kupo spells are brand new, so please tell us how they feel in your game.
+**This is a community playtest.** It was tested in our lab. The way the balloons and islands are drawn is new in this version, so please tell us if anything still disappears at some camera angles.
 
 **Mods → Add from GitHub → `35MillInteractive/mog-ride`** · Needs **XI: Forever Offline v0.5.10**
 
@@ -25,15 +25,19 @@ Type `/mogride cross`. Three balloons, red, green and blue, float up on a timeta
 
 - When two decks touch, a **green line** shows: run across!
 - The line turns orange and blinks just before they part.
-- Fall, and a Moogle catches you and brings you back. Falling costs you nothing but time.
+- Fall, and you really fall, all the way to the ground. The red balloon comes back to where it started, so hop on and try again.
 - Reach the moon garden and you get your time. Type `/mogride home` to come down.
 - `/mogride cross easy` gives you more time, `/mogride cross hard` less.
 
-Your squad waits for you at the start.
+Squad mates who stand close to you at the start come aboard and run across after you. The others wait below.
+
+## Far land
+
+Seen from high up, a zone ends in mid-air. In **Valkurm Dunes** hills, mountains and sea now go on beyond the edge. It is scenery only, you can't walk there. Type `/mogride land` to hide it or bring it back. More zones are planned.
 
 ## Kupo Red, Green and Blue
 
-Three spells of your own, already learned when you log in. Find them under **Magic → Moogle Magic** (the button says **Trust** if you don't use [Mog Tent](https://github.com/35MillInteractive/mog-tent)). Each has its own casting effect and leaves a coloured glow on you for a minute. For now they are for show. We have plans for them.
+Three spells of your own, already learned when you log in. Find them under **Magic → Moogle Magic** (the button says **Trust** if you don't use [Mog Tent](https://github.com/35MillInteractive/mog-tent)). Each has its own casting effect and leaves a coloured glow and a buff with its own icon on you for 30 seconds. You can cast each one again after 5 seconds. For now they are for show. We have plans for them.
 
 ![Kupo Red, Kupo Green and Kupo Blue](previews/kupo-spells.jpg)
 
@@ -48,6 +52,7 @@ Three spells of your own, already learned when you log in. Find them under **Mag
 | `/mogride off` | Sends the balloon away |
 | `/mogride cross` | Starts the crossing (also `cross easy` and `cross hard`) |
 | `/mogride home` | Ends the crossing and takes you down |
+| `/mogride land` | Hides or shows the far land |
 
 ![The sky island and the moon garden](previews/islands.jpg)
 
@@ -55,6 +60,7 @@ Three spells of your own, already learned when you log in. Find them under **Mag
 
 - The balloon needs room. If it says there is none, try a flatter, more open spot or face another way.
 - Works on its own, and next to Mog Tent and Kingdom of Altonis. A tent and a balloon can't be up at the same time: put one away first.
+- Now and then a tiny pink dot may blink in the top left corner while a balloon is up. That is Mog Ride checking that its picture reaches your screen.
 - If the client crashes while you are up there, just log back in. If your character ends up somewhere odd, use a warp.
 - Turn Mog Ride off in the Mods page and the three spells go with it.
 
