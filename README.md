@@ -33,7 +33,7 @@ Squad mates who stand close to you at the start come aboard and run across after
 
 ## Far land
 
-Seen from high up, a zone ends in mid-air. In **Valkurm Dunes** hills, mountains and sea now go on beyond the edge. It is scenery only, you can't walk there. Type `/mogride land` to hide it or bring it back. More zones are planned.
+Seen from high up, a zone ends in mid-air. In **Valkurm Dunes** hills, mountains and sea now go on beyond the edge. It is scenery only, you can't walk there. It shows while a balloon is up. Type `/mogride land` to hide it or bring it back, or `/mogride land always` to see it without a balloon too. More zones are planned.
 
 ## Kupo Red, Green and Blue
 
@@ -53,6 +53,7 @@ Three spells of your own, already learned when you log in. Find them under **Mag
 | `/mogride cross` | Starts the crossing (also `cross easy` and `cross hard`) |
 | `/mogride home` | Ends the crossing and takes you down |
 | `/mogride land` | Hides or shows the far land |
+| `/mogride land always` | Shows the far land without a balloon too |
 
 ![The sky island and the moon garden](previews/islands.jpg)
 
