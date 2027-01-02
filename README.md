@@ -1,8 +1,8 @@
 # Mog Ride
 
-Climb aboard a Moogle balloon and really ride it. Fly to islands in the sky with your squad, run from balloon to balloon in the air, and cast three new spells: Kupo Red, Kupo Green and Kupo Blue. New: in Valkurm Dunes the land now goes on beyond the edge of the zone.
+Climb aboard a Moogle balloon and really ride it. Fly to islands in the sky with your squad, run from balloon to balloon in the air, and cast three new spells: Kupo Red, Kupo Green and Kupo Blue. New: on the whole road from Bastok to Jeuno, the land now goes on beyond the edge of each zone.
 
-**This is a community playtest.** It was tested in our lab. The way the balloons and islands are drawn is new in this version, so please tell us if anything still disappears at some camera angles.
+**This is a community playtest.** It was tested in our lab. Please tell us if anything still disappears at some camera angles.
 
 **Mods → Add from GitHub → `35MillInteractive/mog-ride`** · Needs **XI: Forever Offline v0.5.10**
 
@@ -33,7 +33,7 @@ Squad mates who stand close to you at the start come aboard and run across after
 
 ## Far land
 
-Seen from high up, a zone ends in mid-air. In **Valkurm Dunes** hills, mountains and sea now go on beyond the edge. It is scenery only, you can't walk there. It shows while a balloon is up. Type `/mogride land` to hide it or bring it back, or `/mogride land always` to see it without a balloon too. More zones are planned.
+Seen from high up, a zone ends in mid-air. In six zones the land now goes on beyond the edge: **North and South Gustaberg, Konschtat Highlands, Pashhow Marshlands, Rolanberry Fields** and **Valkurm Dunes**. It is scenery only, you can't walk there. It shows while a balloon is up. Type `/mogride land` to hide it or bring it back, or `/mogride land always` to see it without a balloon too. More zones are planned.
 
 ## Kupo Red, Green and Blue
 
